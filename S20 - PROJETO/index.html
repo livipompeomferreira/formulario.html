@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulário de Resíduos Eletrônicos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Formulário sobre Resíduos Eletrônicos</h1>
+        <p>
+            Os resíduos eletrônicos, também chamados de <strong>lixo eletrônico</strong>, 
+            são todos os equipamentos elétricos ou eletrônicos que não têm mais utilidade 
+            ou foram descartados, como celulares, computadores, televisores, baterias e 
+            eletrodomésticos. O descarte incorreto pode liberar metais pesados e substâncias 
+            tóxicas que prejudicam o meio ambiente e a saúde humana.
+        </p>
+
+        <form action="https://formsubmit.co/livpompeo@gmail.com" method="POST">
+            
+            <label>1. Você sabe o que são resíduos eletrônicos?</label>
+            <div class="radio-group">
+                <label><input type="radio" name="conhecimento" value="sim" required> Sim</label>
+                <label><input type="radio" name="conhecimento" value="nao"> Não</label>
+                <label><input type="radio" name="conhecimento" value="parcial"> Parcialmente</label>
+            </div>
+
+            <label>2. Quais desses resíduos eletrônicos você possui atualmente em casa?</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="residuos[]" value="celular"> Celular antigo</label>
+                <label><input type="checkbox" name="residuos[]" value="bateria"> Bateria</label>
+                <label><input type="checkbox" name="residuos[]" value="computador"> Computador/Notebook</label>
+                <label><input type="checkbox" name="residuos[]" value="televisao"> Televisão</label>
+                <label><input type="checkbox" name="residuos[]" value="eletrodomesticos"> Pequenos eletrodomésticos</label>
+                <label><input type="checkbox" name="residuos[]" value="outros"> Outros</label>
+            </div>
+
+            <label>3. O que você costuma fazer quando um eletrônico deixa de funcionar?</label>
+            <div class="radio-group">
+                <label><input type="radio" name="destino" value="guarda" required> Guardar em casa</label>
+                <label><input type="radio" name="destino" value="lixo"> Jogar no lixo comum</label>
+                <label><input type="radio" name="destino" value="reciclagem"> Levar para pontos de coleta/reciclagem</label>
+                <label><input type="radio" name="destino" value="vender"> Vender ou doar</label>
+            </div>
+
+            <label>4. Você conhece pontos de coleta de lixo eletrônico na sua cidade?</label>
+            <div class="radio-group">
+                <label><input type="radio" name="coleta" value="sim" required> Sim</label>
+                <label><input type="radio" name="coleta" value="nao"> Não</label>
+                <label><input type="radio" name="coleta" value="talvez"> Já ouvi falar, mas não sei onde ficam</label>
+            </div>
+
+            <label>5. Em uma escala de 1 a 5, quanto você se preocupa com o descarte correto desses resíduos?</label>
+            <div class="scale-group">
+                <label><input type="radio" name="escala" value="1" required> 1</label>
+                <label><input type="radio" name="escala" value="2"> 2</label>
+                <label><input type="radio" name="escala" value="3"> 3</label>
+                <label><input type="radio" name="escala" value="4"> 4</label>
+                <label><input type="radio" name="escala" value="5"> 5</label>
+            </div>
+
+            <label>6. Você teria interesse em participar de campanhas de conscientização sobre lixo eletrônico?</label>
+            <div class="radio-group">
+                <label><input type="radio" name="campanhas" value="sim" required> Sim</label>
+                <label><input type="radio" name="campanhas" value="nao"> Não</label>
+                <label><input type="radio" name="campanhas" value="talvez"> Talvez</label>
+            </div>
+
+            <label>7. Você tem alguma sugestão ou comentário sobre como melhorar o descarte de lixo eletrônico?</label>
+            <textarea name="comentarios" placeholder="Escreva aqui..."></textarea>
+
+            <input type="submit" value="Enviar Formulário">
+        </form>
+    </div>
+</body>
+</html>
+

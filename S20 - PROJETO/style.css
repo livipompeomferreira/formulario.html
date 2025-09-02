@@ -1,0 +1,93 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f3e8ff;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 750px;
+    background: #fff;
+    margin: 50px auto;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    border: 2px solid #a855f7;
+}
+
+h1 {
+    text-align: center;
+    color: #6d28d9;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+p {
+    text-align: justify;
+    margin-bottom: 25px;
+    color: #555;
+    line-height: 1.6;
+}
+
+label {
+    display: block;
+    margin-top: 18px;
+    font-weight: bold;
+    color: #4c1d95;
+}
+
+.radio-group,
+.checkbox-group,
+.scale-group {
+    margin-top: 8px;
+    margin-bottom: 18px;
+}
+
+.radio-group label,
+.checkbox-group label,
+.scale-group label {
+    display: inline-block;
+    margin-right: 15px;
+    font-weight: normal;
+    cursor: pointer;
+    color: #333;
+    padding: 6px 10px;
+    border-radius: 8px;
+    transition: background 0.3s ease;
+}
+
+.radio-group label:hover,
+.checkbox-group label:hover,
+.scale-group label:hover {
+    background: #ede9fe;
+}
+
+textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #a78bfa;
+    resize: none;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+input[type="submit"] {
+    display: block;
+    margin: 25px auto 0;
+    background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+    color: #fff;
+    font-size: 17px;
+    font-weight: bold;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.3s ease;
+    box-shadow: 0 4px 12px rgba(124, 58, 237, 0.3);
+}
+
+input[type="submit"]:hover {
+    background: linear-gradient(135deg, #7c3aed, #6d28d9);
+    transform: scale(1.05);
+}
